@@ -20,22 +20,6 @@
 
 React 19, TypeScript, Vite. Шрифты — Darker Grotesque и Work Sans.
 
-## Запуск
-
-```bash
-npm install
-npm run dev
-```
-
-Сайт откроется на `http://127.0.0.1:5173/`.
-
-| Команда | Что делает |
-| --- | --- |
-| `npm run dev` | локальная разработка |
-| `npm run build` | проверка типов и сборка |
-| `npm run preview` | просмотр собранной версии |
-| `npm run lint` | проверка oxlint |
-
 ## Структура
 
 ```
